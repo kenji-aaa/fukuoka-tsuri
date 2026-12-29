@@ -4,7 +4,9 @@
 
 ## 遊び方
 
-Webサーバーに置いて `index.html` を開きます。手元で試すとき:
+https://kenji-aaa.github.io/fukuoka-tsuri/ を開きます。`main` にプッシュすると、1分ほどでこのページにも反映されます。
+
+手元で試すとき:
 
 ```
 python -m http.server 8000
@@ -16,4 +18,4 @@ python -m http.server 8000
 
 ## 素材の出典
 
-写真・音・人物モデルは、それぞれの作者のものです。作者とライセンス（CC0、CC BY 4.0、CC BY-SA、MIT、国土地理院 地理院タイルなど）は、ゲーム内の「写真と素材の出典」に全部のせています。元の記述は `game.js` の `credit` と `data.js` の `CREDIT` です。素材を差しかえたら、ここも直してください。
+写真・音・人物モデルは、それぞれの作者のものです。作者とライセンス（CC0、CC BY 4.0、CC BY-SA、MIT、国土地理院 地理院タイルなど）は、ゲーム内の「写真と素材の出典」に全部のせています。元の記述は `game.js` の `credit` と `data.js` の `CREDIT` です。素材を差しかえたら、ここも直してください。全文を付けることが条件のライセンスは `THIRD_PARTY_LICENSES.md` にあります。
