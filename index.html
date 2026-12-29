@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>福岡つりめぐり</title>
+<meta name="claude:search" content="福岡市魚釣りマップの10スポットをめぐる、実際の地形・空・魚の写真を使った3Dの釣りゲーム。実際の航空写真の地図で釣り場を選び、釣り人の背中ごしのTPS視点で左右にねらってキャスト、水中カメラを見ながらアタリに合わせて釣り上げる。晴れ・くもり・雨・強風と潮の満ち引きで景色と釣れる魚が毎日変わり、波や雨、リールの音は本物の録音。次に行く釣り場や誘い方の案内つき。ポイントで竿・リール・ライン・仕掛け・船を買うと沖の大物をねらえる。図鑑と依頼つき。A realistic third-person 3D fishing simulator with a map, gear shop, fish collection, daily weather and tides, real recorded sound and boat trips.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yusei+Magic&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="home">
+  <header>
+    <h1>福岡つりめぐり</h1>
+    <p id="clock"></p>
+    <p class="pt"><b data-pt>0</b> pt</p>
+    <nav>
+      <button id="bShop">釣具屋</button><button id="bBook">図鑑</button><button id="bQuest">依頼</button><claude-share></claude-share>
+    </nav>
+  </header>
+  <div id="guide" hidden></div>
+  <main>
+    <section id="map" aria-label="釣り場の地図"><img id="land" src="assets/map.jpg" alt=""><div id="pins"></div></section>
+    <aside>
+      <div id="chips" class="scroll" aria-label="釣り場の一覧"></div>
+      <div id="side"></div>
+      <div id="goal"></div>
+      <div id="more"><button id="bStory">はじまりの話</button><button id="bCredit">写真と素材の出典</button></div>
+    </aside>
+  </main>
+</div>
+
+<div id="play" hidden>
+  <div id="stage"><canvas id="cv" role="img" aria-label="釣り人の後ろから見た海。水面に魚影が見える"></canvas><div id="pip" hidden><span>水中カメラ</span></div><div id="mk" hidden><i></i></div><p id="pop" aria-hidden="true"></p><div id="cue" hidden><b id="cueT"></b><div><span>魚の体力</span><i><em id="hp"></em></i><span id="cueD"></span></div></div><p id="wait" role="status" hidden></p>
+    <div id="top"><button id="bBack">マップへ</button><p><strong id="pn"></strong><span id="pt2"></span><span id="pt3"></span></p><p class="pt"><b data-pt>0</b> pt</p><button id="bMute" aria-pressed="false">音あり</button></div>
+  </div>
+  <div id="ctl">
+    <div id="tabs" role="group" aria-label="釣り方"></div>
+    <p id="say" aria-live="polite"></p>
+    <div id="gauge" class="off"><span>ゆるい</span><span>ちょうどいい</span><span>切れる！</span><u></u><i></i></div>
+    <div id="btns"><button id="bRet" hidden>回収する</button><button id="act">長押しでキャスト</button></div>
+  </div>
+</div>
+
+<section id="op" hidden aria-label="はじまりの話">
+  <div id="opBg"></div><div id="opMap"></div>
+  <h2 id="opH">福岡つりめぐり</h2>
+  <button id="opSkip">話をとばす</button>
+  <div id="opBox"><b id="opN" hidden></b><p id="opT" aria-hidden="true"></p><p id="opR" class="sr" aria-live="polite"></p><button id="opGo">はじめる</button></div>
+</section>
+
+<dialog id="dlg" aria-labelledby="dt"><div class="dh"><h2 id="dt"></h2><p class="pt"><b data-pt>0</b> pt</p><button id="dx">とじる</button></div><div id="db"></div></dialog>
+<dialog id="res" aria-labelledby="rn"><div id="flag"></div></dialog>
+<div id="toast" role="status"></div>
+<script src="data.js"></script>
+<script src="fish.js"></script>
+<script src="weather.js"></script>
+<script src="sound.js"></script>
+<script src="scene3d.js"></script>
+<script src="props.js"></script>
+<script src="guide.js"></script>
+<script src="game.js"></script>
+<script src="story.js"></script>
+</body>
+</html>
